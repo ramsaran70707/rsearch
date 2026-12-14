@@ -1,0 +1,2 @@
+# Ownership and Borrowing in Rust
+Rust manages memory through ownership. Every value has a single owner, and when the owner goes out of scope the value is dropped. References let code borrow a value without taking ownership. The borrow checker enforces that you have either one mutable reference or any number of shared references, which prevents data races at compile time without a garbage collector.

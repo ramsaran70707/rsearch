@@ -1,0 +1,2 @@
+# How Garbage Collection Works
+A garbage collector automatically reclaims memory that a program no longer uses. Tracing collectors start from roots such as the stack and global variables and mark every reachable object; unmarked objects are swept. Generational collectors exploit the observation that most objects die young. Languages like Java, Go and C# rely on garbage collection, trading some pause time for safety and convenience.

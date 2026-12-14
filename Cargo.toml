@@ -1,0 +1,12 @@
+[package]
+name = "rsearch"
+version = "0.1.0"
+edition = "2021"
+description = "A full-text search engine: positional inverted index, BM25 ranking, phrase/boolean/prefix queries"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+
+[profile.release]
+lto = true
